@@ -1,0 +1,11 @@
+[project]
+name = "coding-agent-session-exporter"
+version = "1.0.0"
+description = "Export the local session data of AI coding harnesses into one zip, raw, with a session-to-repo index."
+readme = "README.md"
+requires-python = "==3.12.*"
+# Standard library only. Add packages with `uv add <name>`; uv.lock pins them.
+dependencies = []
+
+[tool.uv]
+package = false
